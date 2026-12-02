@@ -28,3 +28,6 @@ HIMA-OS/.obsidian/cache/
 # Safelle-Lieferantenfotos (Fremdmarke, gesperrt) — bleiben lokal/OneDrive, nicht im Repo
 Safelle Bilder/
 Safelle fotos/
+
+# Claude Code lokale Einstellungen
+.claude/settings.local.json
